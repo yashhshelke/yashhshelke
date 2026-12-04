@@ -151,20 +151,6 @@ Co-Founder of Velquix | Building intelligent applications, scalable backend syst
 
 ---
 
-## 📈 Contribution Activity
-
-<p align="center">
-  <a href="https://github.com/yashhshelke?tab=overview#contribution-calendar">
-    View my live contribution calendar on GitHub
-  </a>
-</p>
-
-<p align="center">
-  <sub>GitHub's contribution calendar is the authoritative source. README analytics cards may refresh later due to caching.</sub>
-</p>
-
----
-
 ## 🐍 Contribution Snake
 
 <p align="center">
