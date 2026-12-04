@@ -131,7 +131,7 @@ Co-Founder of Velquix | Building intelligent applications, scalable backend syst
 <p align="center">
   <img
     width="95%"
-    src="https://streak-stats.demolab.com/?user=yashhshelke&theme=dark&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakNum=39D353&sideNums=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&dates=8B949E&stroke=30363D"
+    src="https://streak-stats.demolab.com/?user=yashhshelke&theme=dark&hide_border=true&background=0D1117&ring=39D353&fire=39D353&currStreakNum=39D353&sideNums=39D353&currStreakLabel=39D353&sideLabels=C9D1D9&dates=8B949E&stroke=30363D&timezone=Asia%2FKolkata&v=20261204"
     alt="GitHub Contribution Streak"
   />
 </p>
@@ -154,11 +154,13 @@ Co-Founder of Velquix | Building intelligent applications, scalable backend syst
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=yashhshelke&bg_color=0d1117&color=39d353&line=39d353&point=ffffff&area=true&hide_border=true"
-    alt="GitHub Contribution Activity Graph"
-  />
+  <a href="https://github.com/yashhshelke?tab=overview#contribution-calendar">
+    View my live contribution calendar on GitHub
+  </a>
+</p>
+
+<p align="center">
+  <sub>GitHub's contribution calendar is the authoritative source. README analytics cards may refresh later due to caching.</sub>
 </p>
 
 ---
