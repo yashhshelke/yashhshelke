@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 320" width="960" height="320" role="img" aria-labelledby="title desc">
+<title id="title">Yash Shelke — YASH.OS</title><desc id="desc">Original hovering VEX-01 robot with blinking mint eyes, orbiting telemetry and a developer identity banner.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a25"/><stop offset="1" stop-color="#080e16"/></linearGradient>
+<linearGradient id="shell" x2="0" y2="1"><stop stop-color="#334a58"/><stop offset="1" stop-color="#14232e"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8299b0" stroke-opacity=".08"/></pattern>
+<radialGradient id="halo"><stop stop-color="#56e6b4" stop-opacity=".13"/><stop offset="1" stop-color="#56e6b4" stop-opacity="0"/></radialGradient>
+</defs>
+<style>
+@keyframes hover{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes blink{0%,43%,47%,100%{transform:scaleY(1)}45%{transform:scaleY(.12)}}
+@keyframes orbit{to{transform:rotate(360deg)}}
+@keyframes breathe{0%,100%{opacity:.45}50%{opacity:1}}
+@keyframes sweep{0%{transform:translateY(0);opacity:0}20%,80%{opacity:.65}100%{transform:translateY(50px);opacity:0}}
+@keyframes cursor{50%{opacity:0}}
+.bot{animation:hover 4s ease-in-out infinite}.eyes{transform-box:fill-box;transform-origin:center;animation:blink 5s infinite}.orb{transform-origin:745px 158px;animation:orbit 20s linear infinite}.pulse{animation:breathe 3s ease-in-out infinite}.scan{animation:sweep 5s linear infinite}.cursor{animation:cursor 1.2s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="958" height="318" rx="20" fill="url(#bg)" stroke="#334652"/><rect x="1" y="1" width="958" height="318" rx="20" fill="url(#grid)"/>
+<path d="M25 55H935M25 267H935" stroke="#293b47"/><path d="M540 55V267" stroke="#293b47" stroke-dasharray="3 8"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+<circle cx="36" cy="29" r="4" fill="#79f5d0" class="pulse"/><text x="49" y="34" font-size="13" fill="#79f5d0" letter-spacing="2">YASH.OS / IDENTITY</text><text x="925" y="34" text-anchor="end" fill="#a0b3c3" font-size="12">BUILD 01 · INDIA</text>
+<text x="39" y="94" fill="#9eb3c4" font-size="15" letter-spacing="3">HELLO, WORLD<tspan class="cursor" fill="#79f5d0">_</tspan></text>
+<text x="35" y="153" fill="#f0f6fc" font-size="59" font-weight="700" letter-spacing="-3">YASH SHELKE.</text>
+<text x="39" y="188" fill="#79f5d0" font-size="17">Full-stack developer / Velquix co-founder</text>
+<text x="39" y="218" fill="#b5c6d3" font-size="15">Interfaces, APIs, mobile apps &amp; applied AI.</text>
+<rect x="39" y="235" width="190" height="19" rx="4" fill="#16342f"/><text x="49" y="249" fill="#9cf3d8" font-size="11" letter-spacing="1">BUILD · LEARN · SHIP</text>
+<text x="36" y="292" fill="#8ca4b6" font-size="12">01 / PRODUCT ENGINEERING</text><text x="925" y="292" text-anchor="end" fill="#8ca4b6" font-size="12">VEX-01 / COMPANION ACTIVE</text>
+</g>
+<circle cx="745" cy="158" r="124" fill="url(#halo)"/><circle cx="745" cy="158" r="103" fill="none" stroke="#355260" stroke-dasharray="3 8"/><circle cx="745" cy="158" r="88" fill="none" stroke="#243e49"/>
+<g class="orb"><path d="M745 55A103 103 0 0 1 848 158" stroke="#79f5d0" stroke-width="1.6" fill="none" opacity=".65"/><circle cx="848" cy="158" r="4" fill="#79f5d0"/><circle cx="642" cy="158" r="3" fill="#7eaaff"/></g>
+<ellipse cx="745" cy="244" rx="46" ry="7" fill="#79f5d0" opacity=".12"/>
+<g class="bot" stroke-linejoin="round">
+<path d="M745 97V79" stroke="#9dbac6" stroke-width="3"/><circle cx="745" cy="76" r="5" fill="#79f5d0" class="pulse"/>
+<path d="M682 111L699 95H791L808 111V167L791 184H699L682 167Z" fill="url(#shell)" stroke="#9dc6cc" stroke-width="2"/>
+<rect x="692" y="114" width="106" height="52" rx="14" fill="#06121b" stroke="#436777" stroke-width="1.5"/>
+<g class="eyes" fill="#79f5d0"><rect x="711" y="126" width="12" height="19" rx="6"/><rect x="767" y="126" width="12" height="19" rx="6"/></g>
+<path d="M736 151Q745 158 754 151" stroke="#79f5d0" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+<path d="M700 116H790" class="scan" stroke="#79f5d0" opacity="0"/>
+<path d="M709 193H781L791 209L775 228H715L699 209Z" fill="url(#shell)" stroke="#9dc6cc" stroke-width="1.8"/>
+<path d="M745 198L756 209L745 220L734 209Z" fill="#79f5d0" class="pulse"/>
+<path d="M675 188L660 200L665 220M815 188L830 200L825 220" stroke="#789baa" stroke-width="9" fill="none" stroke-linecap="round"/>
+</g>
+</svg>
