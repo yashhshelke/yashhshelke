@@ -64,11 +64,14 @@ I enjoy taking an idea from a thoughtful interface to a working API, a reliable 
 
 <p align="center"><a href="https://github.com/yashhshelke?tab=achievements">GitHub achievements</a> · <a href="https://github.com/yashhshelke?tab=overview">Contribution history</a></p>
 
-### VEX City — contribution district
+### 3D contribution calendar
 
-<img src="assets/generated/vex-city.svg" width="100%" alt="VEX City: an isometric district where each day of GitHub activity is a plot and building height represents contribution count. Weekly activity is shown below." />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/generated/calendar-dark.svg">
+  <img alt="3D GitHub contribution calendar for Yash Shelke" src="assets/generated/calendar.svg" width="100%">
+</picture>
 
-<sub>Rolling 365 days, UTC. Building heights use a normalized square-root scale; zero-activity days remain empty plots. The skyline and weekly signal use API-visible contribution counts and refresh daily after the workflow is enabled on main. Private activity depends on GitHub visibility settings. No simulated counts are published.</sub>
+<sub>Generated daily from GitHub activity using <a href="https://github.com/yoshi389111/github-profile-3d-contrib">GitHub Profile 3D Contrib</a> (MIT). Private activity depends on GitHub visibility and token access.</sub>
 
 ## 05 / What's next
 
