@@ -9,6 +9,9 @@ Co-Founder of Velquix | Building intelligent applications, scalable backend syst
 </p>
 
 <p align="center">
+  <a href="https://yashshelke.me">
+    <img src="https://img.shields.io/badge/Personal_Portfolio-Visit-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
   <a href="https://velquix.dev">
     <img src="https://img.shields.io/badge/Velquix-Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
@@ -198,6 +201,9 @@ Co-Founder of Velquix | Building intelligent applications, scalable backend syst
 ## 📫 Connect With Me
 
 <p align="center">
+  <a href="https://yashshelke.me">
+    <img src="https://img.shields.io/badge/Portfolio-yashshelke.me-111827?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+  </a>
   <a href="https://velquix.dev">
     <img src="https://img.shields.io/badge/Velquix-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
